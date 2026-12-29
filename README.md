@@ -2,6 +2,18 @@
 
 An experimental chat interface powered by Karma.yt, utilizing the advanced AI and image generation capabilities of Pollinations. Explore various AI models for interactive text and image generation, with local storage for seamless conversation continuity. This project is an innovative integration of Pollinations technologies to create a unique and flexible chat experience.
 
+## Recap (2025)
+
+- **Jan 6, 2025**: the whole project landed in two commits: the chat UI (Next.js 14, Tailwind, shadcn/ui), the `/api/messages` route that sends text prompts to `text.pollinations.ai` and builds image URLs on `image.pollinations.ai` (1024×1024, random seed, chosen model), then page metadata.
+- Image upload with a vision description is sketched in the API route but commented out.
+- Inactive: no commits since January 6, 2025.
+
+## 📦 Stack
+
+- Next.js 14.2 (App Router) · React 18 · TypeScript
+- Tailwind CSS 3 · shadcn/ui (Radix)
+- Pollinations text and image endpoints; no API key or `.env` needed
+
 ## 📧 Contact
 
 If you have any questions or suggestions, feel free to reach out to us via email at: **hello@pollinations.ai**
@@ -24,7 +36,7 @@ Before running the project locally, make sure you have the following:
 1. Clone the repository:
 
    ```bash
-   git clone https://github.com/diogo-karma/pollinations-chatbox.git
+   git clone https://github.com/chakra-gold/pollinations-chatbox.git
    cd pollinations-chatbox
    ```
 
@@ -67,6 +79,8 @@ Before running the project locally, make sure you have the following:
    ```
 
 4. Open the app in your browser at [http://localhost:3000](http://localhost:3000).
+
+Other scripts: `pnpm build`, `pnpm start` and `pnpm lint`.
 
 ## 🛠️ Folder Structure
 
